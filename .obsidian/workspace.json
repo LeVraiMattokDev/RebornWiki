@@ -1,0 +1,250 @@
+{
+  "main": {
+    "id": "d225a53c3ed383c8",
+    "type": "split",
+    "children": [
+      {
+        "id": "9f53c063614fd7bc",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "426f22aa38bc169b",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Wiki/Première connexion !.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Première connexion !"
+            }
+          },
+          {
+            "id": "a0b9b1b7b743692a",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Wiki/La première connexion au lobby.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "La première connexion au lobby"
+            }
+          },
+          {
+            "id": "9a4332bc966c9a9e",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Wiki/La première connexion au survie.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "La première connexion au survie"
+            }
+          },
+          {
+            "id": "340f4b5c2a75f990",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Wiki/Les bases du Survie.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Les bases du Survie"
+            }
+          }
+        ],
+        "currentTab": 3
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "e2feff885113ef58",
+    "type": "split",
+    "children": [
+      {
+        "id": "08b188c4c8ce2c2e",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "785b3d8daaba0e67",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Explorateur de fichiers"
+            }
+          },
+          {
+            "id": "92d7a9e5e9b0e5ad",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Rechercher"
+            }
+          },
+          {
+            "id": "1f88e4700c8f2dfd",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Signets"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "200586cf88b7b4b8",
+    "type": "split",
+    "children": [
+      {
+        "id": "d272e1c0b764db31",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "5b5044654b3e17c9",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Wiki/Les bases du Survie.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Rétrolien pour Les bases du Survie"
+            }
+          },
+          {
+            "id": "76868e4611b4b146",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Wiki/Les bases du Survie.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Liens sortants de Les bases du Survie"
+            }
+          },
+          {
+            "id": "9ff52479e3806bb4",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Mots-clés"
+            }
+          },
+          {
+            "id": "9dd0edce0bcd5c72",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "Toutes les propriétés"
+            }
+          },
+          {
+            "id": "458678ff0b2b0658",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Wiki/Les bases du Survie.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Plan de Les bases du Survie"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Ouvrir le sélecteur rapide": false,
+      "graph:Ouvrir la vue graphique": false,
+      "canvas:Créer une nouvelle toile": false,
+      "daily-notes:Ouvrir la note quotidienne": false,
+      "templates:Insérer le modèle": false,
+      "command-palette:Ouvrir la palette de commandes": false,
+      "bases:Créer une nouvelle base": false
+    }
+  },
+  "active": "340f4b5c2a75f990",
+  "lastOpenFiles": [
+    "RebornWiki",
+    "Wiki/La première connexion au survie.md",
+    "Wiki/La première connexion au lobby.md",
+    "Wiki/Première connexion !.md",
+    "Wiki/Les bases du Survie.md",
+    "Pasted image 20260330234254.png",
+    "Pasted image 20260330234116.png",
+    "Sans titre",
+    "Pasted image 20260330232945.png",
+    "Pasted image 20260330232316.png",
+    "Pasted image 20260330232227.png",
+    "Pasted image 20260330232142.png",
+    "Pasted image 20260330231911.png",
+    "Pasted image 20260330231704.png",
+    "Pasted image 20260330231637.png",
+    "Pasted image 20260330231555.png",
+    "Bienvenue.md",
+    "Wiki"
+  ]
+}
