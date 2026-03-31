@@ -5,4 +5,4 @@ Pour rejoindre le lobby tu dois démarrer ton client Minecraft préféré en ***
 Aller dans Multiplayer (Multijoueur en français) et taper Add Server (Ajouter un serveur en français) et rentrer ces informations là : 
 ![[Pasted image 20260330231429.png]]
 
-Et plus qu'as cliquer sur Play (Jouer en français) ! 
+Et plus qu'à cliquer sur Play (Jouer en français) ! 
